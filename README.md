@@ -49,7 +49,7 @@ pip install -r requirements.txt
 
 This will install all necessary libraries including:
 - TensorFlow for deep learning
-- Flask for web application
+- FastAPI for web application
 - Other required dependencies
 
 ## Project Structure
@@ -70,7 +70,7 @@ melanoma-skin-detection/
 
 1. Make sure your virtual environment is activated
 
-2. Start the FastAPI pplication:
+2. Start the FastAPI application:
 ```bash
 uvicorn main:app --reload
 ```
