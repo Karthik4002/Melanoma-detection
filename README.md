@@ -17,8 +17,8 @@ This project implements a skin cancer detection system using Python and deep lea
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/abdulsaheel/melanoma-skin-detection.git
-cd melanoma-skin-detection
+git clone https://github.com/Karthik4002/Melanoma-detection.git
+cd Melanoma-detection
 ```
 
 ### Setting Up Virtual Environment
